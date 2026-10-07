@@ -4,6 +4,8 @@ date: 2026-05-13 00:00 +09:00
 tags:
     - watch
     - tips
+redirect_from:
+    - /blog/2026/05/13/casio-watches-improvised
 ---
 
 [F-91W](https://www.casio.com/jp/watches/casio/casio-collection/products/standard/f-91w/ "F-91W \| CASIO")をはじめとする593ムーブメントを搭載した腕時計の最大の弱点は、暗すぎるLEDライトにあるだろう。この弱点を解消したELバックライト搭載の[F-105W](https://www.casio.com/jp/watches/casio/product.F-105W-1A/ "F-105W-1AWJH \| CASIO")はいつの間にか生産終了、もう手軽には手に入れられない。F-91Wには[非純正の改造部品](https://www.etsy.com/jp/listing/1448973768/kashiof-91wa-158a-159a-171w-59f "Casio F-91W、A-158、A-159、A-171、W-59、F-94W、Sensor、Olleeなどに対応したバックライト拡散板。はんだ付け不要の改造/アップグレード。 - Etsy 日本")が存在する。光を拡散する板を挿入することで、確かに均一な光をもたらしている。が、しかし、製品自体で一つ、日本までの送料でもう一つ、F-91W本体を買える金額がかかる。それならF-91W本体3つ分の価格で他のモデルを買う方がいい。例えば下記のような。
