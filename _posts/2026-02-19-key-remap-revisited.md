@@ -31,7 +31,7 @@ Githubの[Releasesページ](https://github.com/jtroo/kanata/releases)からバ�
 
 私の使用例として、JIS配列のキーボードをUS配列として使用する際に用いている、CapsLockを「ろ」に割り当てる設定を示す。以下を`/etc/kanata/01-default.kbd`として保存する。
 
-```
+```conf
 (defsrc
   caps  IntlRo
 )

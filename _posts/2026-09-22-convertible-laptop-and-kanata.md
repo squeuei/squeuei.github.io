@@ -40,7 +40,7 @@ fuser -v /dev/input/eventX
 
 さて、どうするか。`kanata`は[`linux-dev-names-exclude`を使ってデバイス名でgrab対象から外すことができる](https://jtroo.github.io/config.html#linux-only-linux-dev-names-exclude "Kanata Configuration Guide")。これを使うことにした。キーリマップを設定しているファイルに下記の記述を追加する。デバイス名は環境に合わせて変更する。
 
-```kanata
+```conf
 (defcfg
   linux-dev-names-exclude (
     "Intel HID 5 button array"

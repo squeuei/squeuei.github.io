@@ -33,10 +33,10 @@ layout: default
 <aside>
     <nav class="chrono">
         {% if post.next.url %}
-        <a class="go-left sakura-blossom no-border " href="{{site.baseurl}}{{post.next.url}}">&laquo; {{post.next.title}} </a>
+        <a class="go-left no-border " href="{{site.baseurl}}{{post.next.url}}">&laquo; {{post.next.title}} </a>
         {% endif %}
         {% if post.previous.url %}
-        <a class="go-right sakura-fade no-border " href="{{ site.baseurl }}{{post.previous.url}}">{{post.previous.title}} &raquo;</a>
+        <a class="go-right no-border " href="{{ site.baseurl }}{{post.previous.url}}">{{post.previous.title}} &raquo;</a>
         {% endif %}
     </nav>
 </aside>

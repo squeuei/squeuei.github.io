@@ -42,7 +42,7 @@ tags:
 
 ここら辺の*usual suspects*を組み合わせることで、1セルの中で複数行、複数列を出力に持つ処理を記述し切ることができる。たとえば、スピル配列と複数列の出力を持つ関数を使って以下のような処理が書ける。
 
-```Excel
+```excel
 =drop(reduce("", sequence(30),lambda(acc, x, vstack(acc,hstack(average(chooserows(A1:Z30, x)), product(chooserows(A1:Z30, x))^(1/columns(chooserows(A1:Z30, x))))))),1)
 ```
 
@@ -50,7 +50,7 @@ tags:
 
 Matlabのequivalent codeはこう。関数型言語ならもっとExcelに寄せて書くことができるだろう。というか、Excelが関数型言語の考え方に沿って記述できるようになった、という方が正しいのだけど。
 
-```Matlab
+```matlab
 result = [];
 for i = 1:size(data,1)
     [a, b] = some_func(data(i,:));
@@ -79,7 +79,7 @@ Walter | Good
 
 A,B列以外のどこかのセルに下式を入力する。
 
-```Excel
+```excel
 =let(
     data_matrix, A:.B,
     group_name, choosecols(data_matrix,2),

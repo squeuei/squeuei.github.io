@@ -10,12 +10,13 @@
     <!-- Assets -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css/normalize.css" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sakura.css@1/css/sakura-earthly.css" type="text/css" media="screen">
-    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/custom.css"  media="screen"/>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sakura.css@1/css/sakura-dark.css" media="screen and (prefers-color-scheme: dark)" />
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/custom.css"  media="screen"/>
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/typography.css">
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/svg-icons.css">
     <!-- <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon"> -->
-
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax.css" media="screen">
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax-dark.css" media="screen and (prefers-color-scheme: dark)">
     <!-- SEO tags-->
     {% seo %}
     {% feed_meta %}
@@ -24,11 +25,11 @@
 <body>
     <header>
         <nav>
-            <a class="sakura-blossom no-border" href="{{ site.baseurl }}/">{{ site.title }}</a> ::
-            <a class="sakura-fade no-border" href="{{ site.baseurl }}/blog/">Blog</a> : 
-            <a class="sakura-fade no-border" href="{{ site.baseurl }}/tag/">Tags</a> : 
-            <a class="sakura-fade no-border" href="{{ site.baseurl }}/category/">Categories</a> : 
-            <a class="sakura-fade no-border" href="{{ site.baseurl }}/about/">About</a>
+            <a class="no-border" href="{{ site.baseurl }}/">{{ site.title }}</a> ::
+            <a class="no-border" href="{{ site.baseurl }}/blog/">Blog</a> : 
+            <a class="no-border" href="{{ site.baseurl }}/tag/">Tags</a> : 
+            <a class="no-border" href="{{ site.baseurl }}/category/">Categories</a> : 
+            <a class="no-border" href="{{ site.baseurl }}/about/">About</a>
         </nav>
     </header>
     <main>

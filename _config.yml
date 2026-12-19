@@ -67,3 +67,8 @@ plugins:
     - jekyll-archives
     - jekyll-redirect-from
     - jekyll_picture_tag
+
+kramdown:
+  math_engine: katex
+  math_engine_opts:
+    output: mathml

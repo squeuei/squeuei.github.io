@@ -51,6 +51,10 @@ jobs:
           ruby-version: '3.4.10' # Not needed with a .ruby-version file
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
+      - name: Generate syntax CSS
+        run: |
+          bundle exec rougify style github.light > assets/css/syntax.css
+          bundle exec rougify style github.dark  > assets/css/syntax-dark.css
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6

@@ -27,7 +27,7 @@ US配列キーボードへ換装したThinkpad X390にDebianをインストー�
 
 xinputとevtestを使えるようにした上で`/etc/udev/hwdb.d`にファイルを作れば良い。左辺の値はevtestを用いて調べる。右辺の値は`/usr/include/linux/input-event-codes.h`を参照して決定する。
 
-```hwdb
+```conf
 evdev:name:Chicony PFU-68 USB Keyboard:dmi:bvn*:bvr*:bd*:svn*:pn*
   KEYBOARD_KEY_70035=leftalt
   KEYBOARD_KEY_700E2=leftmeta
@@ -46,7 +46,7 @@ evdev:name:Chicony PFU-68 USB Keyboard:dmi:bvn*:bvr*:bd*:svn*:pn*
 
 ちなみに、上の記事で解説されている通りに、いちいち再接続しなくても以下のコマンドでキーボード設定の再読込が可能だ。
 
-```terminal
+```console
 % sudo udevadm hwdb --update
 % sudo udevadm trigger
 ```
