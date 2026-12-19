@@ -1,0 +1,20 @@
+{% assign footer_post = include.post %}
+<footer>
+    {% if footer_post.categories.size > 0 %}
+    <nav>
+        <small><em>Category: {% for category in footer_post.categories %}<a href="{{ site.baseurl }}/category/{{ category | slugify }}/">{{ category }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</em></small>
+    </nav>
+    {% endif %}
+    {% if footer_post.tags.size > 0 %}
+    <nav>
+        <small><em>Tag: {% for tag in footer_post.tags %}<a href="{{ site.baseurl }}/tag/{{ tag | slugify }}/">#{{ tag }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</em></small>
+    </nav>
+    {% endif %}
+    <address>
+        <small><em>Posted by {{ footer_post.author }}{% if site.license %}, {{ site.license }}{% endif %}</em></small>
+    </address>
+    <div><small><em>Published: <time datetime="{{ footer_post.date | date_to_xmlschema }}">{{ footer_post.date | date: site.date_format }}</time></em></small></div>
+    {% if footer_post.last_modified_at %}
+    <div><small><em>Updated: <time datetime="{{ footer_post.last_modified_at | date_to_xmlschema }}">{{ footer_post.last_modified_at | date_to_xmlschema | date: site.date_format }}</time></em></small></div>
+    {% endif %}
+</footer>

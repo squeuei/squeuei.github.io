@@ -8,26 +8,7 @@ layout: default
         <h1>{{ post.title }}</h1>
     </header>
     {{ content }}
-    <footer>
-            {% if post.categories.size > 0 %}
-            <nav>
-                <small><em>Category: {% for category in post.categories %}{% assign slugified_category = category | slugify %}<a href="{{ site.baseurl}}/category/{{ slugified_category }}/">{{ category }}</a>{% if forloop.last %}{% else %}, {% endif %}{% endfor %}</em></small>
-            </nav>
-            {% endif %}
-            {% if post.tags.size > 0 %}
-            <nav>
-                <small><em>Tag: {% for tag in post.tags %}{% assign slugified_tag = tag | slugify %}<a href="{{ site.baseurl}}/tag/{{ slugified_tag }}/">#{{ tag }}</a>{% if forloop.last %}{% else %}, {% endif %}
-                {% endfor %}</em></small>
-            </nav>
-            {% endif %}
-            <address>
-                <small><em>Posted by {{ post.author }}{% if site.license %}, {{site.license}}{% endif %}</em></small>
-            </address>
-            <div><small><em>Published: <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: site.date_format }}</time></em></small></div>
-{% if post.last_modified_at %}
-<div><small><em>Updated: <time datetime="{{ post.last_modified_at | date_to_xmlschema }}">{{ post.last_modified_at | date: site.date_format }}</time></em></small></div>
-{% endif %}
-    </footer>
+    {% include post-footer.html post=post %}
     {% include comments.html %}
 </article>
 <aside>

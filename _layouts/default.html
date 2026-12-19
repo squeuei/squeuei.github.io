@@ -17,6 +17,7 @@
     <!-- <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon"> -->
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax.css" media="screen">
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax-dark.css" media="screen and (prefers-color-scheme: dark)">
+
     <!-- SEO tags-->
     {% seo %}
     {% feed_meta %}
@@ -25,10 +26,10 @@
 <body>
     <header>
         <nav>
-            <a class="no-border" href="{{ site.baseurl }}/">{{ site.title }}</a> ::
-            <a class="no-border" href="{{ site.baseurl }}/blog/">Blog</a> : 
-            <a class="no-border" href="{{ site.baseurl }}/tag/">Tags</a> : 
-            <a class="no-border" href="{{ site.baseurl }}/category/">Categories</a> : 
+            <a class="no-border" href="{{ site.baseurl }}/">{{ site.title }}</a> <span aria-hidden="true">::</span>
+            <a class="no-border" href="{{ site.baseurl }}/blog/">Blog</a> <span aria-hidden="true">:</span>
+            <a class="no-border" href="{{ site.baseurl }}/tag/">Tags</a> <span aria-hidden="true">:</span>
+            <a class="no-border" href="{{ site.baseurl }}/category/">Categories</a> <span aria-hidden="true">:</span>
             <a class="no-border" href="{{ site.baseurl }}/about/">About</a>
         </nav>
     </header>

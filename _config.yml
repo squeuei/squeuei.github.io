@@ -5,7 +5,7 @@ description:
 url: 'https://squeuei.github.io'
 baseurl:  
 author:
-    twitter: # twitter user name here
+  twitter: # twitter user name here
 license: 'licensed under <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer" >CC BY 4.0</a> except where otherwise noted.'
 date_format: "%FT%T%:z"
 timezone: Asia/Tokyo
@@ -23,11 +23,15 @@ defaults:
 # Third-party services
 # just leave empty to disable it
 google_analytics:
-disqus_shortname:
+giscus: # leave repo empty to disable comments
+  repo:        # e.g. "username/repo"
+  repo_id:
+  category:
+  category_id:
 twitter:
-    username:
-    card: summary
-
+  username:
+  card: summary
+  
 # Includes an icon in the 'ABOUT' page for each username you enter
 footer-links:
   dribbble:
@@ -61,12 +65,12 @@ feed:
   posts_limit: 100
 
 plugins:
-    - jekyll-sitemap
-    - jekyll-feed
-    - jekyll-seo-tag
-    - jekyll-archives
-    - jekyll-redirect-from
-    - jekyll_picture_tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-archives
+  - jekyll-redirect-from
+  - jekyll_picture_tag
 
 kramdown:
   math_engine: katex

@@ -3,28 +3,16 @@ layout: default
 title: "Blog All Posts"
 ---
 <h1>Blog All Posts</h1>
-{% for post in site.posts %}
-    {% capture post_year %}{{ post.date | date: '%Y' }}{% endcapture %}
-    {% capture post_month %}{{ post.date | date: '%m' }}{% endcapture %}
-    {% if forloop.first %}
-        <h2>{{ post_year }}-{{ post_month }}</h2>
-        <ul>
-    {% endif %}
-    {% if forloop.first == false %}
-        {% assign previous_index = forloop.index0 | minus: 1 %}
-        {% capture previous_post_month %}{{ site.posts[previous_index].date | date: '%m' }}{% endcapture %}
-        {% if post_month != previous_post_month %}
-        </ul>
-        <h2>{{ post_year }}-{{ post_month }}</h2>
-        <ul>
-        {% endif %}
-    {% endif %}
+{% assign posts_by_month = site.posts | group_by_exp: "post", "post.date | date: '%Y-%m'" %}
+{% for month in posts_by_month %}
+<h2>{{ month.name }}</h2>
+<ul>
+    {% for post in month.items %}
     <li class="list-item">
         <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><small><em><span class="inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
     </li>
-    {% if forloop.last %}
-        </ul>
-    {% endif %}
+    {% endfor %}
+</ul>
 {% endfor %}
 {% if site.footer-links.rss %}
 <footer class="profile-icon-wrapper">
