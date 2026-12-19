@@ -5,7 +5,7 @@ layout: default
 <h1> {{ page.type | capitalize }} : {{ page.title }}</h1>
 <ul>
   {% for post in page.posts %}
-  <li style="padding-bottom:7px;">
+  <li class="list-item">
     <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><small><em><span class="sakura-blossom inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
 </li>
   {% endfor %}

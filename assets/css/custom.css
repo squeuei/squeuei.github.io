@@ -60,24 +60,15 @@ li ol {
     display: inline-block;
 }
 
-/* Chronological post table */
+/* Chronological post navigation */
 .chrono {
-    display: table;
-    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 1rem;
 }
-
-.chrono a {
-    display: table-cell;
-    vertical-align: middle;
-}
-
-.chrono .go-left {
-    float: left;
-    text-align: left;
-}
-
 .chrono .go-right {
-    float: right;
+    margin-left: auto;
     text-align: right;
 }
 
@@ -90,3 +81,5 @@ iframe[src*="youtube-nocookie.com"] {
   aspect-ratio: 16 / 9;
   max-width: 100%;
 }
+
+.list-item { padding-bottom: 7px; }

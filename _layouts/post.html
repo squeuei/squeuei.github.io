@@ -9,14 +9,14 @@ layout: default
     </header>
     {{ content }}
     <footer>
-            {% if page.categories.size > 0 %}
+            {% if post.categories.size > 0 %}
             <nav>
-                <small><em>Category: {% for category in page.categories %}{% assign slugified_category = category | slugify %}<a href="{{ site.baseurl}}/category/{{ slugified_category }}">{{ slugified_category }}</a>{% if forloop.last %}{% else %}, {% endif %}{% endfor %}</em></small>
+                <small><em>Category: {% for category in post.categories %}{% assign slugified_category = category | slugify %}<a href="{{ site.baseurl}}/category/{{ slugified_category }}/">{{ category }}</a>{% if forloop.last %}{% else %}, {% endif %}{% endfor %}</em></small>
             </nav>
             {% endif %}
-            {% if page.tags.size > 0 %}
+            {% if post.tags.size > 0 %}
             <nav>
-                <small><em>Tag: {% for tag in page.tags %}{% assign slugified_tag = tag | slugify %}<a href="{{ site.baseurl}}/tag/{{ slugified_tag }}">#{{ slugified_tag }}</a>{% if forloop.last %}{% else %}, {% endif %}
+                <small><em>Tag: {% for tag in post.tags %}{% assign slugified_tag = tag | slugify %}<a href="{{ site.baseurl}}/tag/{{ slugified_tag }}/">#{{ tag }}</a>{% if forloop.last %}{% else %}, {% endif %}
                 {% endfor %}</em></small>
             </nav>
             {% endif %}
@@ -32,12 +32,11 @@ layout: default
 </article>
 <aside>
     <nav class="chrono">
-        {% if page.next.url %}
-        <a class="go-left sakura-blossom no-border " href="{{site.baseurl}}{{page.next.url}}">&laquo; {{page.next.title}} </a>
+        {% if post.next.url %}
+        <a class="go-left sakura-blossom no-border " href="{{site.baseurl}}{{post.next.url}}">&laquo; {{post.next.title}} </a>
         {% endif %}
-        {% if page.previous.url %}
-        <a class="go-right sakura-fade no-border " href="{{ site.baseurl }}{{page.previous.url}}">{{page.previous.title}} &raquo;</a>
+        {% if post.previous.url %}
+        <a class="go-right sakura-fade no-border " href="{{ site.baseurl }}{{post.previous.url}}">{{post.previous.title}} &raquo;</a>
         {% endif %}
     </nav>
-    <div style="clear: both;"></div>
 </aside>

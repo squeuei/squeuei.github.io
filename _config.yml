@@ -1,5 +1,4 @@
 permalink: /blog/:year/:month/:day/:title
-sakura-jekyll-version: 0.9.0
 # Information required for feed
 title: Constellation # Change this to your site name.
 description:
