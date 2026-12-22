@@ -7,7 +7,7 @@ title: "Categories"
   {% assign sorted_cats = site.categories | sort %}
   {% for cat_iter in sorted_cats %}
   <li class="list-item">
-    <a href="{{ site.baseurl }}/category/{{ cat_iter[0]  | slugify }}/">{{ cat_iter[0] }} ({{ cat_iter[1] | size }})</a> 
+    <a href="{{ site.baseurl }}/category/{{ cat_iter[0]  | slugify }}/">{{ cat_iter[0] | escape }} ({{ cat_iter[1] | size }})</a> 
 </li>
   {% endfor %}
 </ul>

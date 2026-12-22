@@ -1,4 +1,8 @@
 presets:
   default:
-    formats: [original]
+    formats: [avif, webp, original]
+    format_quality: { avif: 45, webp: 50 }
+    widths: [400, 700, 1000, 1400]
+    size: 'min(684px, calc(100vw - 26px))'
+    dimension_attributes: true
     link_source: true

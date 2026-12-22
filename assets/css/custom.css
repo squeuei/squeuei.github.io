@@ -83,3 +83,10 @@ iframe[src*="youtube-nocookie.com"] {
 }
 
 .list-item { padding-bottom: 7px; }
+
+.katex:has(> math[display="block"]) {
+  display: block;
+  margin-bottom: 2.5rem;
+  overflow-x: auto;
+  overflow-y: hidden; 
+}

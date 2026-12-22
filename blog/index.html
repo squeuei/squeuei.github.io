@@ -1,22 +1,24 @@
 ---
 layout: default
 title: "Blog All Posts"
+icons: true
 ---
+
 <h1>Blog All Posts</h1>
 {% assign posts_by_month = site.posts | group_by_exp: "post", "post.date | date: '%Y-%m'" %}
 {% for month in posts_by_month %}
 <h2>{{ month.name }}</h2>
 <ul>
     {% for post in month.items %}
-    <li class="list-item">
-        <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><small><em><span class="inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
+    <li class="list-item"{% if post.lang %} lang="{{ post.lang }}"{% endif %}>
+        <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title | escape }}</a><small><em><span class="inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
     </li>
     {% endfor %}
 </ul>
 {% endfor %}
 {% if site.footer-links.rss %}
 <footer class="profile-icon-wrapper">
-    <nav class="profile-icons">
+    <nav class="profile-icons" aria-label="Feed">
 <a href="{{ site.baseurl }}/feed.xml" title="Atom"><i class="svg-icon rss"></i></a>
 </nav>
 </footer>

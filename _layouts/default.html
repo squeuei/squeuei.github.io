@@ -8,12 +8,14 @@
     <meta name="color-scheme" content="light dark">
 
     <!-- Assets -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css/normalize.css" type="text/css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8/normalize.css" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sakura.css@1/css/sakura-earthly.css" type="text/css" media="screen">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sakura.css@1/css/sakura-dark.css" media="screen and (prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/custom.css"  media="screen"/>
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/typography.css">
+    {% if page.icons %}
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/svg-icons.css">
+    {% endif %}
     <!-- <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon"> -->
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax.css" media="screen">
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax-dark.css" media="screen and (prefers-color-scheme: dark)">
@@ -21,11 +23,18 @@
     <!-- SEO tags-->
     {% seo %}
     {% feed_meta %}
+    <script type="speculationrules">
+        {"prefetch":[{"where":{"and":[
+        {"href_matches":"{{ site.baseurl }}/*"},
+        {"not":{"href_matches":"{{ site.baseurl }}/assets/*"}},
+        {"not":{"href_matches":"{{ site.baseurl }}/feed.xml"}}
+        ]},"eagerness":"moderate"}]}
+    </script>
 </head>
 
 <body>
     <header>
-        <nav>
+        <nav aria-label="Main">
             <a class="no-border" href="{{ site.baseurl }}/">{{ site.title }}</a> <span aria-hidden="true">::</span>
             <a class="no-border" href="{{ site.baseurl }}/blog/">Blog</a> <span aria-hidden="true">:</span>
             <a class="no-border" href="{{ site.baseurl }}/tag/">Tags</a> <span aria-hidden="true">:</span>

@@ -2,6 +2,7 @@
 layout:   page
 title:  About
 permalink:  /about/
+icons: true
 ---
 
 - [github](https://github.com/squeuei)
@@ -39,7 +40,7 @@ permalink:  /about/
 > - *“奇跡より約束が好き”* - [田村ゆかり／「W:Wonder tale」MUSIC VIDEO](https://www.youtube.com/watch?v=mcty1jm1z7I)
 
 <footer class="profile-icon-wrapper">
-    <nav class="profile-icons">
+    <nav class="profile-icons" aria-label="Social links">
         {% include svg-icons.html %}
     </nav>
 </footer>

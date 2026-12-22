@@ -7,19 +7,10 @@
   overflow-wrap: anywhere;
 }
 
-:root:lang(ja) {
-  font-kerning: none;
-}
+[lang|="ja"] { font-kerning: none;   text-wrap: wrap; }
+[lang|="en"] { font-kerning: normal; text-wrap: pretty; }
 
-:root:lang(en) {
-  font-kerning: normal;
-  text-wrap: pretty;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-kerning: normal;
-  text-wrap: pretty;
-}
+h1, h2, h3, h4, h5, h6 { font-kerning: normal; text-wrap: balance; }
 
 h1:lang(ja), h2:lang(ja), h3:lang(ja),
 h4:lang(ja), h5:lang(ja), h6:lang(ja) {

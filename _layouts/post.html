@@ -5,19 +5,19 @@ layout: default
 {% assign post = page %}
 <article id="post">
     <header>
-        <h1>{{ post.title }}</h1>
+        <h1>{{ post.title  | escape}}</h1>
     </header>
     {{ content }}
     {% include post-footer.html post=post %}
     {% include comments.html %}
 </article>
 <aside>
-    <nav class="chrono">
+    <nav class="chrono" aria-label="Adjacent posts">
         {% if post.next.url %}
-        <a class="go-left no-border " href="{{site.baseurl}}{{post.next.url}}">&laquo; {{post.next.title}} </a>
+        <a class="go-left no-border"{% if post.next.lang %} lang="{{ post.next.lang }}"{% endif %} href="{{site.baseurl}}{{post.next.url}}">&laquo; {{post.next.title  | escape }} </a>
         {% endif %}
         {% if post.previous.url %}
-        <a class="go-right no-border " href="{{ site.baseurl }}{{post.previous.url}}">{{post.previous.title}} &raquo;</a>
+        <a class="go-right no-border"{% if post.previous.lang %} lang="{{ post.previous.lang }}"{% endif %} href="{{ site.baseurl }}{{post.previous.url}}">{{post.previous.title  | escape }} &raquo;</a>
         {% endif %}
     </nav>
 </aside>

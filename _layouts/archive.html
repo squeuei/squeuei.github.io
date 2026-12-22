@@ -2,11 +2,11 @@
 layout: default
 ---
 
-<h1> {{ page.type | capitalize }} : {{ page.title }}</h1>
+<h1> {{ page.type | capitalize }} : {{ page.title  | escape}}</h1>
 <ul>
   {% for post in page.posts %}
-  <li class="list-item">
-    <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><small><em><span class="inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
+  <li class="list-item"{% if post.lang %} lang="{{ post.lang }}"{% endif %}>
+    <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title | escape }}</a><small><em><span class="inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
 </li>
   {% endfor %}
 </ul>

@@ -1,15 +1,16 @@
 permalink: /blog/:year/:month/:day/:title
-# Information required for feed
-title: Constellation # Change this to your site name.
+title: Constellation
 description:
 url: 'https://squeuei.github.io'
 baseurl:  
 author:
+  name: squeuei
   twitter: # twitter user name here
 license: 'licensed under <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer" >CC BY 4.0</a> except where otherwise noted.'
 date_format: "%FT%T%:z"
 timezone: Asia/Tokyo
 lang: ja
+exclude: [README.md, LICENSE.txt]
 
 defaults:
   -
@@ -28,9 +29,9 @@ giscus: # leave repo empty to disable comments
   repo_id:
   category:
   category_id:
-twitter:
-  username:
-  card: summary
+#twitter:
+#  username: 
+#  card: summary
   
 # Includes an icon in the 'ABOUT' page for each username you enter
 footer-links:
