@@ -35,18 +35,7 @@ giscus: # leave repo empty to disable comments
   
 # Includes an icon in the 'ABOUT' page for each username you enter
 footer-links:
-  dribbble:
-  email:
-  facebook:
-  flickr:
-  github:
-  instagram:
-  linkedin:
-  pinterest:
   rss: True # just type anything here for a working RSS icon
-  twitter:
-  stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
-  youtube: # channel/<your_long_string> or user/<user-name>
 
 jekyll-archives:
   enabled: 
