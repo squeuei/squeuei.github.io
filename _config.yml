@@ -33,9 +33,6 @@ giscus: # leave repo empty to disable comments
 #  username: 
 #  card: summary
   
-footer-links:
-  rss: True # just type anything here for a working RSS icon
-
 jekyll-archives:
   enabled: 
     - tags
